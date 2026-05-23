@@ -1,2 +1,36 @@
 .DS_Store
 
+# --- Hermes local/temp safeguards ---
+Thumbs.db
+desktop.ini
+*~
+*.swp
+*.swo
+*.tmp
+*.temp
+*.bak
+*.orig
+~$*.doc
+~$*.docx
+~$*.xls
+~$*.xlsx
+~$*.ppt
+~$*.pptx
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+.cache/
+tmp/
+temp/
+logs/
+*.log
+*.pid
+*.crdownload
+*.download
+
